@@ -1,1 +1,1 @@
-{"schema":"chisel-custody-shard-v1","year":2024,"prefix":"fc","records":[]}
+{"schema":"chisel-custody-shard-v1","year":2024,"prefix":"fc","records":[{"coin":"evm","txid":"fc515940ffee7c8c621025c301e26816c584320d9a5fcb53cc86646634ce122e","paths":["transactions/evm/137/54173/54173843/fc515940ffee7c8c621025c301e26816c584320d9a5fcb53cc86646634ce122e.json"]},{"coin":"evm","txid":"fc9ce1bf505828f988e4d3fcefe3a8a66bf2a2d74c2ec1d2a01e914a96ea70d2","paths":["transactions/evm/137/53956/53956150/fc9ce1bf505828f988e4d3fcefe3a8a66bf2a2d74c2ec1d2a01e914a96ea70d2.json"]}]}
