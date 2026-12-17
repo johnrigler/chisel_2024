@@ -1,1 +1,1 @@
-{"schema":"chisel-custody-v1","year":2024,"records":133,"files":133,"shardPattern":"{prefix}.json","portalRows":133,"observations":{},"scope":"Tracked paths; not consensus verification or complete ledger coverage"}
+{"schema":"chisel-custody-v1","year":2024,"pathBase":"root","records":133,"files":133,"shardPattern":"{prefix}.json"}
